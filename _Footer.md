@@ -1,0 +1,1 @@
+https://github.com/aAq1wert/afshyn.wiki.git
